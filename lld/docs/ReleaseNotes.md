@@ -41,6 +41,9 @@ from the [LLVM releases web site](https://llvm.org/releases/).
 
 ### COFF Improvements
 
+* Corrected the `.edata` COFF group bounds in ARM64X PDBs when native and
+  ARM64EC export contributions are reordered.
+
 * `lld-link` now emits the PDB FIXUP stream when linking with
   `/debug /debugtype:cv,fixup` or `/debug /profile`. The stream is present even
   when there are no fixup records, and can be inspected with
